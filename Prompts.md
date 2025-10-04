@@ -5,7 +5,6 @@
 **(this AI workflow will make you learn anything 10x faster):**
 <img width="718" height="395" alt="image" src="https://github.com/user-attachments/assets/a924837a-8cc3-40df-872c-47d88ae80aa2" />
 
-
 **Tip 1(Chat GPT):**
 <img width="757" height="473" alt="image" src="https://github.com/user-attachments/assets/cc58ed8e-176b-42bc-a9fd-51ba0e6a0196" />
 
